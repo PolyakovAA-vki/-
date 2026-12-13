@@ -1,11 +1,14 @@
-using System.Windows;
+﻿using System.Windows;
+using Authoris.ViewModels;
 
-namespace Authoris;
-
-public partial class MainWindow : Window
+namespace Authoris
 {
-    public MainWindow()
+    public partial class MainWindow : Window
     {
-        InitializeComponent();
+        public MainWindow()
+        {
+            InitializeComponent();
+            DataContext = new MainViewModel();
+        }
     }
 }
